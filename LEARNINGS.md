@@ -60,7 +60,7 @@ pipeline again.
   that shares a stdlib or tool name silently shadows it.
 - **The GUI at 1024×768.** The CI screenshot ([`demo/img/gui.png`](demo/img/gui.png)) shows two bugs: clam's
   readonly combobox paints our light text on light grey, and the window is taller than a 768 px
-  screen minus the taskbar. Fixed on `agent/sw-gui` with a ttk style map, a 4-row scrollable worker table,
+  screen minus the taskbar. Fixed in `131ca0a` with a ttk style map, a 4-row scrollable worker table,
   and a window capped to the screen height.
 - **A double-counted stat.** `progress_summary.chunk_bytes_moved` reads 199,229,440. That is exactly twice
   the 99,614,720 bytes of the two `big.bin` files: `chunk_progress` adds each chunk, and then `worker_finished`
